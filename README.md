@@ -1,7 +1,5 @@
 # Octo IP Toolkit
 
-<img src="./assets/lightsaber.gif" alt="Animated lightsaber" width="80" height="80">
-
 Octo is a client-side subnet toolkit for IPv4 networks. It calculates address ranges and masks, splits networks into equal subnets, sizes prefixes for host requirements, plans variable-length subnet masks (VLSM), summarizes routes, and checks common connectivity scenarios.
 
 Its LIVE ! [octo.vyzz.runs-on.dev](https://octo.vyzz.runs-on.dev).
